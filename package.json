@@ -3,10 +3,13 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "author": "Jair Hyan Fernandes da Silva",
+  "license": "MIT",
+  "description": "Programa para cálculo de Sólidos geométricos",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
 }
